@@ -1,7 +1,7 @@
 # Registo/Pedido de mensagem com password
 
     POST http://dev.api.aodispor.pt/users/register
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Content-Type: application/json
     {
          "telephone": "+351 912461135"
@@ -10,7 +10,7 @@
 # Pedir o objecto do utilizador
 
     GET http://dev.api.aodispor.pt/users/me
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
 # Fazer update do objecto do utilizador
@@ -18,7 +18,7 @@
 NOTA: neste caso apenas para adicionar o código postal
 
     POST http://dev.api.aodispor.pt/users/me
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
     Content-Type: application/json
     {
@@ -28,13 +28,13 @@ NOTA: neste caso apenas para adicionar o código postal
 # Pedir o perfil do utilizador
 
     GET http://dev.api.aodispor.pt/users/me/profile
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
 # Fazer update do perfil do utilizador
 
     POST http://dev.api.aodispor.pt/users/me/profile
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
     Content-Type: application/json
     {
@@ -44,11 +44,11 @@ NOTA: neste caso apenas para adicionar o código postal
 # Fazer upload do avatar do utilizador
 
     PUT http://dev.api.aodispor.pt/users/me/profile/avatar
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
 # Pesquisa 
 
     GET http://dev.api.aodispor.pt/profiles/search
-    API-Authentication 4bsHGsYeva6eud8VsLiKEVVQYQEgmfCafwtuNrhuFYFcPjxWnT[YYYYMMDD]
+    API-Authentication [aquela chave pré-definida]
 
