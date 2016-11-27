@@ -1,6 +1,6 @@
 # Registo/Pedido de mensagem com password
 
-    POST http://dev.api.aodispor.pt/users/register
+    POST http://api.aodispor.pt/users/register
     API-Authentication [aquela chave pré-definida]
     Content-Type: application/json
     {
@@ -9,7 +9,7 @@
 
 # Pedir o objecto do utilizador
 
-    GET http://dev.api.aodispor.pt/users/me
+    GET http://api.aodispor.pt/users/me
     API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
@@ -17,7 +17,7 @@
 
 NOTA: neste caso apenas para adicionar o código postal
 
-    POST http://dev.api.aodispor.pt/users/me
+    POST http://api.aodispor.pt/users/me
     API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
     Content-Type: application/json
@@ -27,13 +27,13 @@ NOTA: neste caso apenas para adicionar o código postal
 
 # Pedir o perfil do utilizador
 
-    GET http://dev.api.aodispor.pt/users/me/profile
+    GET http://api.aodispor.pt/users/me/profile
     API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
 # Fazer update do perfil do utilizador
 
-    POST http://dev.api.aodispor.pt/users/me/profile
+    POST http://api.aodispor.pt/users/me/profile
     API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
     Content-Type: application/json
@@ -43,12 +43,12 @@ NOTA: neste caso apenas para adicionar o código postal
 
 # Fazer upload do avatar do utilizador
 
-    PUT http://dev.api.aodispor.pt/users/me/profile/avatar
+    PUT http://api.aodispor.pt/users/me/profile/avatar
     API-Authentication [aquela chave pré-definida]
     Authorization Basic [o que for]
 
 # Pesquisa 
 
-    GET http://dev.api.aodispor.pt/profiles/search
+    GET http://api.aodispor.pt/profiles/search
     API-Authentication [aquela chave pré-definida]
 
