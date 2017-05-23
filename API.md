@@ -50,5 +50,5 @@ NOTA: neste caso apenas para adicionar o código postal
 # Pesquisa 
 
     GET http://api.aodispor.pt/profiles/search
-    API-Authentication [aquela chave pré-definida]
+    API-Authorization [aquela chave pré-definida]
 
